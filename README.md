@@ -32,25 +32,25 @@ DeepTrace is an experimental AI-powered web application that analyzes uploaded v
 Explore the DeepTrace web application through the following screenshots.
 
 ### Home Page
-![DeepTrace Home Page](screenshots/DeepTraceHomePage.JPG)
+![DeepTrace Home Page](DeepTraceHomePage.JPG)
 
 ### User Registration
-![DeepTrace Signup Page](screenshots/DeepTraceSignupPage.JPG)
+![DeepTrace Signup Page](DeepTraceSignupPage.JPG)
 
 ### User Login
-![DeepTrace Signin Page](screenshots/DeepTraceSigninPage.JPG)
+![DeepTrace Signin Page](DeepTraceSigninPage.JPG)
 
 ### Video Analysis
-![DeepTrace Analyze Page](screenshots/DeepTraceAnalyzePage.JPG)
+![DeepTrace Analyze Page](DeepTraceAnalyzePage.JPG)
 
 ### Detection Results
-![DeepTrace Output Page](screenshots/DeepTraceOutputPage.JPG)
+![DeepTrace Output Page](DeepTraceOutputPage.JPG)
 
 ### Command-Line Analysis Output
-![DeepTrace Command Output](screenshots/DeepTraceCmdOutputPage.JPG)
+![DeepTrace Command Output](DeepTraceCmdOutputPage.JPG)
 
 ### Application Workflow
-![DeepTrace Application Steps](screenshots/DeepTraceStepsPage.JPG)
+![DeepTrace Application Steps](DeepTraceStepsPage.JPG)
 
 ## How It Works
 
