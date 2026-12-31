@@ -27,6 +27,31 @@ DeepTrace is an experimental AI-powered web application that analyzes uploaded v
 | Database                   | Django-configured database; SQLite if configured |
 | Model Formats              | PyTorch `.pth`, ONNX `.onnx`                     |
 
+## Application Preview
+
+Explore the DeepTrace web application through the following screenshots.
+
+### Home Page
+![DeepTrace Home Page](screenshots/DeepTraceHomePage.JPG)
+
+### User Registration
+![DeepTrace Signup Page](screenshots/DeepTraceSignupPage.JPG)
+
+### User Login
+![DeepTrace Signin Page](screenshots/DeepTraceSigninPage.JPG)
+
+### Video Analysis
+![DeepTrace Analyze Page](screenshots/DeepTraceAnalyzePage.JPG)
+
+### Detection Results
+![DeepTrace Output Page](screenshots/DeepTraceOutputPage.JPG)
+
+### Command-Line Analysis Output
+![DeepTrace Command Output](screenshots/DeepTraceCmdOutputPage.JPG)
+
+### Application Workflow
+![DeepTrace Application Steps](screenshots/DeepTraceStepsPage.JPG)
+
 ## How It Works
 
 1. The user signs in and uploads a video.
